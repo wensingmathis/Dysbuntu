@@ -191,12 +191,12 @@ Suite bureautique utilisée pour les documents.
 
 Projet : https://github.com/ONLYOFFICE
 
-### Mullvad Browser
+Vivaldi Browser
+N
+avigateur web personnalisable basé sur Chromium, conçu pour offrir de nombreuses fonctionnalités et une expérience de navigation flexible.
 
-Navigateur basé sur Firefox, conçu pour protéger la vie privée et limiter le pistage en ligne.
-
-GitHub : https://github.com/mullvad/mullvad-browser
-
+Site officiel : https://vivaldi.com/
+GitHub : https://github.com/ric2b/Vivaldi-browser-temp-repo
 ### Stirling PDF
 
 Outil libre permettant de manipuler et modifier des fichiers PDF.
