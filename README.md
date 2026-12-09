@@ -10,6 +10,7 @@
 Dysbuntu est un projet open source d'accessibilité informatique basé sur Ubuntu, conçu pour faciliter l'usage de Linux par les personnes dyslexiques, dysgraphiques ou dysorthographiques.
 
 Le projet vise à rendre l'informatique plus lisible, plus simple et plus inclusive, tout en restant libre, privé et personnalisable.
+Ce projet bénéficie d’une assistance par intelligence artificielle pour certaines tâches de développement, notamment la rédaction de code, la documentation et les corrections.
 
 ---
 
